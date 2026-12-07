@@ -74,3 +74,7 @@ Os parâmetros de cada projeto ficam em `docs/PROJECT_CONTEXT.md`. Há um modelo
 ## Créditos
 
 `handoff` é adaptada de [mattpocock/skills](https://github.com/mattpocock/skills), licença MIT.
+
+## Licença
+
+[MIT](LICENSE). A `handoff` mantém o aviso de copyright do autor original.
