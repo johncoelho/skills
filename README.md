@@ -1,6 +1,8 @@
 # skills
 
-Skills para o [Claude Code](https://docs.claude.com/en/docs/claude-code/skills), nascidas da prática de criar, publicar e operar jogos e apps. São genéricas: os dados de cada projeto ficam no repositório do projeto.
+Coleção de skills para o [Claude Code](https://docs.claude.com/en/docs/claude-code/skills), organizadas por assunto, uma pasta para cada. São genéricas: os dados de cada projeto ficam no repositório do projeto.
+
+Skill nova entra em `<assunto>/<nome>/SKILL.md`; o assunto pode ser qualquer um, e o instalador a encontra sozinho.
 
 ## Catálogo
 
